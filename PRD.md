@@ -2,263 +2,273 @@
 
 ## 1. Product Summary
 
-The product is a friendly, AI-assisted task manager for personal and professional life. It helps users capture tasks, organize them by life area, prioritize them through a backlog-first system, and choose what to focus on next without guilt or overwhelm.
+AI Life Backlog Companion is an AI-powered task management application that blends Scrum backlog thinking, Kanban execution flow, and supportive coaching. It helps users manage personal and professional responsibilities in one place while reducing overwhelm, improving consistency, and making planning feel human.
 
-The app should feel like visiting a trusted friend who helps the user make progress. It should not feel like a strict productivity dashboard that punishes the user for being behind.
+The product should feel like a calm, trusted companion rather than a strict productivity dashboard. It should help users capture tasks, decide what matters, move work forward through clear states, and learn from their own behavior over time.
 
 Core positioning:
 
-> A friendly AI life backlog that helps you capture tasks, choose what matters next, and move forward without guilt.
+> A friendly AI task manager and life coach that helps you capture work, prioritize wisely, and keep moving without guilt.
 
 Core promise:
 
-> You do not need to finish everything. You just need to know what matters now.
+> You do not need to manage everything perfectly. You need a clear next step, a realistic plan, and support that adapts to you.
 
-## 2. Background And Market Context
+## 2. Background And Opportunity
 
-Current top task managers already solve many core productivity problems:
+Most task managers are good at lists, reminders, and organization, but weak at decision-making, emotional support, and behavior change. They help users store commitments, but they often do not help users stay consistent when energy drops, priorities collide, or avoidance appears.
 
-- Todoist is strong at quick capture, natural language input, labels, priorities, filters, reminders, projects, and simple cross-platform task management.
-- Things is strong at calm personal organization using Inbox, Today, Upcoming, Anytime, Someday, Areas, Projects, tags, deadlines, and start dates.
-- TickTick is strong at combining tasks with calendar views, Kanban, timeline, Pomodoro, habits, and Eisenhower-style prioritization.
-- Microsoft To Do is strong at simplicity, My Day, planned tasks, lists, steps, due dates, reminders, and account-based sync.
-- Motion and Sunsama-style planners show the value of AI planning, time-aware scheduling, guided daily planning, and realistic workload planning.
+This product creates a stronger wedge by combining:
 
-Opportunity:
+- Backlog-oriented planning inspired by Scrum.
+- A clear execution flow inspired by Kanban.
+- AI-powered task creation through conversation.
+- An AI coach that analyzes patterns and offers guidance.
+- Emotion-aware notifications that motivate without shame.
 
-Most task managers are utilitarian. They help users capture and organize work, but they do not deeply address guilt, confusion, decision fatigue, and the emotional cost of competing priorities across life areas. This product should focus on the emotional and prioritization layer: "What matters now, and why?"
+The result should feel like a hybrid of:
 
-Sources used for product research:
-
-- Todoist features: https://www.todoist.com/features
-- Things scheduling model: https://culturedcode.com/things/support/articles/2803579/
-- TickTick feature overview: https://ticktick.com/
-- Apple new design system / Liquid Glass direction: https://developer.apple.com/videos/play/wwdc2025/356/
+- Task manager.
+- Planning assistant.
+- Habit builder.
+- Personal growth companion.
 
 ## 3. Product Vision
 
-Create a mobile-first personal companion that bridges different parts of a user's life: work, personal responsibilities, health, relationships, learning, finance, errands, and long-term goals.
+Create a mobile-first application that helps users organize life and work in a single trusted system while receiving practical AI guidance on what to do next, how to stay consistent, and how to improve their planning habits over time.
 
 The app should help users:
 
-- Capture tasks quickly before they forget them.
-- Understand which tasks matter most.
-- Maintain a single trusted life backlog.
-- Plan today and the week realistically.
-- Reduce guilt around incomplete tasks.
-- Stay motivated through gentle, friend-like nudges.
-- Move forward one meaningful step at a time.
+- Capture tasks quickly through text or voice.
+- Maintain a single trusted backlog.
+- Move tasks clearly through execution states.
+- Prioritize intelligently based on deadlines, goals, and patterns.
+- Reduce task avoidance with coaching and reminders.
+- Build sustainable habits instead of relying on willpower alone.
+- Reflect on progress without guilt.
 
 ## 4. Product Principles
 
-1. Clarity before productivity
-   The product should help the user understand what matters, not simply create more lists.
+1. Clarity before intensity
+   The app should reduce mental noise and make the next step obvious.
 
 2. Guilt-free by design
-   Missed and overdue tasks should be reframed as planning inputs, not failures.
+   Overdue work, unfinished plans, and changing priorities should be reframed as planning signals, not failures.
 
 3. AI explains, user decides
-   AI may recommend and reorder, but the user should be able to see why and override easily.
+   AI can recommend, reorder, summarize, and coach, but users remain in control.
 
-4. Backlog-first, not inbox-first
-   The central system is a life backlog inspired by Scrum, simplified for everyday life.
+4. Backlog-first, execution-forward
+   Users should be able to manage everything in a backlog, then move tasks through a simple Kanban-style flow.
 
-5. Emotional warmth without clutter
-   Motivational messages and friendly copy should be useful, brief, and optional.
+5. Coaching should feel useful, not preachy
+   Guidance should be supportive, practical, reflective, and brief.
 
-6. Extremely easy interface
-   A new user should understand the app within the first 60 seconds.
+6. Low friction wins
+   Capture, planning, updating status, and reviewing performance should all feel quick and lightweight.
 
-## 5. Target Users
+7. Beautiful calm matters
+   The product should use a modern Liquid Glass-inspired design language without hurting readability or focus.
+
+## 5. Core Objectives
+
+- Help users stay consistent and focused.
+- Reduce task avoidance through AI-driven engagement.
+- Provide intelligent prioritization and planning.
+- Act as both a task manager and life coach.
+- Build long-term user trust through transparency and emotional warmth.
+
+## 6. Target Users
 
 ### Primary Persona: The Overloaded Professional
 
 Profile:
 
-- Works full time or studies seriously.
-- Has both professional and personal responsibilities.
-- Often feels guilty about unfinished tasks.
-- Uses notes, reminders, WhatsApp messages, email, or memory to track tasks.
-- Needs help deciding what to do next.
+- Balances work, admin, health, and personal commitments.
+- Often feels mentally crowded by unfinished tasks.
+- Wants help deciding what matters now.
+- Needs support without judgment.
 
 Jobs to be done:
 
 - "Help me get everything out of my head."
-- "Help me choose what matters today."
-- "Help me stop feeling guilty about everything not done."
-- "Help me balance work and personal life."
+- "Help me know what to do today."
+- "Help me stop avoiding important tasks."
+- "Help me balance work and life realistically."
 
 ### Secondary Persona: The Self-Improver
 
 Profile:
 
-- Wants to improve health, learning, finance, relationships, or career.
-- Starts routines but struggles to maintain consistency.
-- Likes gentle coaching and progress reflection.
+- Is trying to improve routines, health, learning, or finances.
+- Likes guidance and reflection.
+- Often starts strong but struggles with consistency.
 
 Jobs to be done:
 
-- "Help me make progress on long-term goals."
-- "Help me build consistency without pressure."
-- "Help me understand where my time and energy are going."
+- "Help me build momentum."
+- "Help me turn vague goals into concrete actions."
+- "Help me see patterns in my behavior."
 
-### Secondary Persona: The Busy Home And Work Coordinator
+### Secondary Persona: The Busy Coordinator
 
 Profile:
 
-- Manages errands, family tasks, household tasks, work deadlines, and appointments.
-- Needs simple reminders and prioritization.
+- Manages household, family, scheduling, and work responsibilities.
+- Needs reminders, prioritization, and a single place to organize.
 
 Jobs to be done:
 
-- "Help me not forget important life stuff."
-- "Help me know what must happen today."
-- "Help me share or coordinate tasks later."
-
-## 6. Goals And Non-Goals
-
-### Product Goals
-
-- Create a simple, friendly task capture and planning experience.
-- Build a central backlog that can prioritize all life tasks.
-- Introduce AI suggestions for task triage, Top 3, quick wins, and weekly planning.
-- Reduce guilt around incomplete tasks through product mechanics and language.
-- Provide a bottom navigation structure that is easy and consistent.
-- Support deadline date and time for important tasks.
-- Support categories, priorities, descriptions, and task status.
-
-### MVP Non-Goals
-
-- Full team project management.
-- Complex Scrum boards for teams.
-- Heavy analytics dashboards.
-- Enterprise administration.
-- Deep third-party integrations beyond basic calendar or notifications.
-- Fully autonomous AI scheduling with no user approval.
-- Social/gamified competition.
+- "Help me not miss important life tasks."
+- "Help me see what is planned and what is falling behind."
+- "Help me stay on top of recurring responsibilities."
 
 ## 7. Success Metrics
 
 ### Activation Metrics
 
-- Percentage of new users who create at least 3 tasks in first session.
-- Percentage of new users who assign at least 1 category.
-- Percentage of new users who complete or defer at least 1 task in first 24 hours.
+- Percentage of users who create at least 3 tasks in their first session.
+- Percentage of users who use AI task creation in first 3 days.
+- Percentage of users who move at least 1 task across workflow states in first week.
 
 ### Engagement Metrics
 
 - Daily active users.
 - Weekly active users.
-- Average number of tasks captured per week.
-- Number of backlog grooming sessions started per user per month.
-- Percentage of users who open Today at least 3 days per week.
-- Percentage of users who use "Not today" or "Move to backlog" instead of abandoning the app.
+- Average tasks created per week.
+- Percentage of users who open Today at least 3 times per week.
+- Percentage of users who interact with AI coach at least once per week.
+- Notification open rate and dismissal rate.
 
 ### Outcome Metrics
 
-- Task completion rate per week.
-- Carryover rate from Today to Backlog.
-- Percentage of AI recommendations accepted.
-- Percentage of users who complete at least one weekly review.
-- Self-reported reduction in overwhelm after onboarding and after week 2.
+- Task completion rate.
+- Backlog-to-completion flow rate.
+- Average time from task creation to completion.
+- Reduction in carryover and stalled tasks over time.
+- Acceptance rate of AI prioritization suggestions.
+- Improvement in commitment score over 3 to 4 weeks.
 
 ### Quality Metrics
 
-- Notification opt-out rate.
-- AI suggestion rejection rate.
-- Average time to create a task.
 - Crash-free sessions.
 - App launch time.
+- AI suggestion rejection rate.
+- Notification opt-out rate.
+- User-reported reduction in overwhelm.
 
 ## 8. Information Architecture
 
-The app should use a bottom navigation bar with five tabs. The left-most tab is the default page. The right-most tab is account/settings.
+The app uses five primary panels in bottom navigation. The left-most panel is the default entry point.
 
-### Tab 1: Today
-
-Purpose:
-
-- The user's daily cockpit.
-- Shows what matters now.
-- Provides a friendly entry point.
-
-Key content:
-
-- Greeting and short supportive line.
-- Top 3 for Today.
-- Quick Wins.
-- Due Soon.
-- Carryover tasks from yesterday with guilt-free actions.
-- Floating quick add button.
-
-### Tab 2: Backlog
+### 1. Today
 
 Purpose:
 
-- The heart of the product.
-- Contains all tasks not completed, grouped and prioritized.
+- Daily command center.
+- Show what matters right now.
+- Reduce decision fatigue at the start of the day.
 
 Key content:
 
-- All tasks.
-- Sort by AI Recommended, Priority, Deadline, Category, Effort.
-- Category grouping.
-- Manual drag ordering.
-- Backlog grooming mode.
-- Life sprint selection.
-- Someday or Later section.
+- Greeting and supportive line.
+- Tasks for today organized into To Do, In Progress, and Completed.
+- AI-selected priorities for the day.
+- Quick wins.
+- Motivational nudges and carryover suggestions.
 
-### Tab 3: Focus
+### 2. Backlog
 
 Purpose:
 
-- Help the user work on one thing at a time.
+- The master planning view.
+- Stores future, unscheduled, and long-horizon work.
+- Supports date-based planning and backlog grooming.
 
 Key content:
 
-- Current focus task.
-- Task description.
-- Next action suggestion.
-- Timer or focus session option.
-- "Done", "Pause", "Need smaller step", "Not now" actions.
-- Gentle completion reflection.
+- Calendar at the top.
+- Tasks mapped to the selected date.
+- Backlog list and planning list.
+- Kanban breakdown by To Do, In Progress, and Completed for selected date.
+- Filters by tags, priority, and category.
 
-### Tab 4: Plan
+### 3. AI
 
 Purpose:
 
-- Time-aware planning and deadline awareness.
+- Main AI interaction surface.
+- Capture, summarize, clarify, and plan through conversation.
 
 Key content:
 
-- Today, week, and upcoming views.
-- Deadlines.
-- Planned work blocks.
-- Calendar integration in later release.
-- Drag tasks into planned slots in later release.
+- Voice and text input.
+- Conversational task creation.
+- AI summarization and structured confirmation.
+- Step-by-step roadmap generation.
+- Reflective questions and coaching prompts.
 
-### Tab 5: You
+### 4. Analytics
 
 Purpose:
 
-- Account, user preferences, settings, and personal reflection.
+- Show patterns, progress, and performance in a constructive way.
 
 Key content:
 
-- Profile.
-- Categories or life areas.
-- AI tone settings.
-- Notification settings.
-- Theme settings.
-- Quiet hours.
-- Privacy and data controls.
-- Weekly wins and simple insights.
+- Tasks created vs completed.
+- Commitment score.
+- Completion trends.
+- Overcommitment indicators.
+- AI-generated insights from the last 3 to 4 weeks.
+
+### 5. Profile
+
+Purpose:
+
+- User account, personalization, and subscription management.
+
+Key content:
+
+- Name, email, username.
+- Password update.
+- Theme preferences.
+- Color customization.
+- App icon selection.
+- Free vs Pro plan.
+- Notification and AI tone settings.
+
+## 9. Workflow Model
+
+The task system combines backlog planning with a Kanban-style execution flow.
+
+Primary flow:
+
+- Backlog
+- To Do
+- In Progress
+- Completed
+
+Behavioral model:
+
+- Backlog is the source of truth for future work.
+- To Do contains planned tasks that the user intends to act on soon.
+- In Progress contains active work the user has started.
+- Completed contains finished work and supports reflection.
+
+Optional secondary states for later phases:
+
+- Someday or Later
+- Blocked
+- Archived
 
 Rationale:
 
-"Insights" should not be a primary MVP tab because most users will not open analytics daily. Reflection can live inside You and weekly review until analytics become important enough to promote.
+- Scrum provides the backlog mindset and planning rhythm.
+- Kanban provides visual progress and ongoing flow.
+- AI adds prioritization, coaching, and dynamic adaptation.
 
-## 9. Core Task Model
+## 10. Core Task Model
 
 Each task should support:
 
@@ -266,268 +276,213 @@ Each task should support:
 - title
 - description
 - category or life area
+- tags
 - priority: low, medium, high
 - deadline date
 - deadline time
-- start date, optional
-- status: backlog, today, focus, planned, someday, completed, archived
-- effort estimate: 5, 15, 30, 60+ minutes
-- energy level: low, medium, high
-- tags or context, optional
-- value score, optional
-- urgency score, optional
-- AI score, generated
-- AI reason, generated
+- scheduled date
+- status: backlog, to do, in progress, completed
+- effort estimate
+- energy level
+- AI score
+- AI reason
+- source: manual, voice, AI conversation, template
 - created at
 - updated at
 - completed at
 - deferred count
-- source: manual, voice, share sheet, AI import, template
 
 For MVP, required fields:
 
 - title
-- category
-- priority
 - status
 - created at
 
-For MVP, optional fields:
+For MVP, recommended structured fields:
 
-- description
+- category
+- priority
+- scheduled date
 - deadline date and time
+- tags
 - effort
-- energy
 
-## 10. Core Features And Requirements
+## 11. Core Features And Requirements
 
-### 10.1 Task Capture
+### 11.1 Task Management System
 
 User story:
 
-As a user, I want to quickly add a task so I can get it out of my head before I forget it.
+As a user, I want a clear workflow for all my responsibilities so I can capture tasks, plan them, and move them forward with less friction.
 
 Requirements:
 
-- User can add a task from any main tab using a floating add button.
-- User can enter title, description, category, priority, deadline date, and deadline time.
-- User can save a task with only a title.
-- If no category is selected, default to Inbox or General.
-- User can edit all task fields after creation.
-- User can mark task complete.
-- User can delete or archive task.
-
-AI-enhanced requirements:
-
-- User can type a natural phrase like "Call mom Sunday evening high priority."
-- AI should suggest category, priority, deadline, effort, and energy when possible.
-- User must approve or edit AI-filled fields before save in MVP.
+- Users can create, edit, complete, and archive tasks.
+- Tasks move through Backlog, To Do, In Progress, and Completed.
+- Tasks support title, description, date, time, priority, and tags.
+- Users can filter tasks by category, tag, date, and priority.
+- Users can view tasks by status and by date.
+- Users can move tasks between workflow states quickly.
 
 Acceptance criteria:
 
 - A task can be created in under 10 seconds with title only.
-- A task with deadline date and time appears in Plan and Due Soon.
-- A task with high priority appears higher in default Backlog order.
+- A task can be moved between statuses in one interaction.
+- The user can see both planned work and active work clearly.
 
-### 10.2 Today
-
-User story:
-
-As a user, I want to open the app and immediately know what to focus on today.
-
-Requirements:
-
-- Today shows a friendly greeting.
-- Today shows Top 3 for Today, selected by AI score and user planning.
-- Today shows Quick Wins under 15 minutes.
-- Today shows Due Soon tasks.
-- Today shows carryover tasks from yesterday in a non-punitive way.
-- User can complete, defer, reschedule, or send tasks back to Backlog.
-
-Guilt-free carryover copy examples:
-
-- "These did not fit yesterday. Want to choose what still matters?"
-- "No guilt. Plans change. Let's decide what belongs today."
-- "This can go back to the backlog if it is not today's task."
-
-Acceptance criteria:
-
-- User can complete a task from Today.
-- User can send a task from Today to Backlog in one tap.
-- User can open an AI explanation for why a task is recommended.
-
-### 10.3 Backlog
+### 11.2 AI-Powered Prioritization
 
 User story:
 
-As a user, I want one trusted place for all tasks across life so I can prioritize clearly.
+As a user, I want the app to help me decide what matters first so I stop wasting energy on constant re-prioritization.
 
 Requirements:
 
-- Backlog shows all active incomplete tasks.
-- Backlog can be sorted by AI Recommended, Priority, Deadline, Category, and Manual Order.
-- User can filter by category.
-- User can drag and reorder manually.
-- Each task row should show title, category, priority, deadline if present, and effort if present.
-- AI Recommended sort should show a short explanation per task on demand.
+- AI should collect relevant input such as goals, deadlines, task type, habits, and user behavior patterns.
+- AI should prioritize tasks using urgency, importance, timing, and recent behavior.
+- AI should improve recommendations over time using past task data.
+- AI should explain why a task is prioritized.
+- Users must be able to override recommendations easily.
 
 Acceptance criteria:
 
-- User can view every active task in Backlog.
-- User can change priority from Backlog.
-- User can move task to Today.
-- User can move task to Someday.
+- Recommended tasks appear clearly in Today and Backlog.
+- Users can view a short explanation for AI ranking.
+- AI recommendations update as deadlines or behavior patterns change.
 
-### 10.4 Backlog Grooming Mode
+### 11.3 AI Task Creation (Voice + Text)
 
 User story:
 
-As a user, I want help cleaning my backlog so stale or unclear tasks do not create stress.
+As a user, I want to speak or type naturally and have AI turn it into a clean task so I do not have to structure everything myself.
 
 Requirements:
 
-- User can start grooming mode from Backlog.
-- Grooming mode presents tasks one at a time or in small batches.
-- User can choose: Keep this week, Move later, Someday, Break down, Delete, Complete.
-- AI can suggest action based on deadline, age, priority, and deferral count.
-- User can exit grooming mode anytime.
+- Users can create tasks via voice or text.
+- AI summarizes user input into a clear task title and description.
+- AI structures task metadata such as time, date, priority, category, and tags.
+- AI asks follow-up questions when details are missing or ambiguous.
+- The user reviews and approves before the task is created.
+- AI can generate a roadmap or step-by-step plan when the task is large.
 
 Acceptance criteria:
 
-- Grooming mode can process at least 5 tasks in a session.
-- User actions update task status immediately.
-- AI suggestion is visible but not forced.
+- Users can input free-form language like "Remind me to prepare the investor deck by Friday afternoon and make it high priority."
+- AI returns a proposed structured task before saving.
+- Large tasks can be broken into smaller subtasks or a roadmap.
 
-### 10.5 Life Sprint Planning
+### 11.4 AI Coach
 
 User story:
 
-As a user, I want to plan a realistic week from my backlog.
+As a user, I want guidance that helps me work better, not just track more tasks.
 
 Requirements:
 
-- User can start "Plan my week" from Backlog or Plan.
-- App suggests a small number of tasks for the next 3 to 7 days.
-- User can accept, remove, or add tasks.
-- App warns if the plan appears overloaded based on effort estimates.
-- Selected tasks become part of Current Sprint or This Week.
+- AI coach analyzes the last 3 to 4 weeks of activity.
+- AI coach identifies patterns such as overcommitting, avoidance, dropped routines, and overlapping tasks.
+- AI coach provides motivational insights, practical suggestions, and reflective questions.
+- AI coach can suggest reducing workload, changing focus, or adjusting priorities.
+- AI coach can help align tasks with larger goals and habits.
 
-MVP simplification:
+Example guidance:
 
-- Do not use complex Scrum terms heavily in user-facing copy.
-- Use friendly labels like "This Week" or "Plan my week."
-- Backlog can remain the internal product concept.
+- "You are overcommitting. Reduce this week's workload by 20%."
+- "You complete health tasks more consistently in the morning."
+- "Three low-value tasks are competing with one important deadline."
 
 Acceptance criteria:
 
-- User can choose tasks for the week.
-- Weekly tasks appear in Today and Plan.
-- Incomplete weekly tasks can be carried over or returned to Backlog.
+- Users can view coaching insights without feeling judged.
+- Insights are actionable, brief, and grounded in real behavior.
+- AI guidance is clearly separated from mandatory system rules.
 
-### 10.6 Focus Mode
+### 11.5 Smart Notifications
 
 User story:
 
-As a user, I want a simple way to focus on one task without seeing everything else.
+As a user, I want reminders that feel timely and motivating so I am more likely to act.
 
 Requirements:
 
-- User can start Focus from a task.
-- Focus shows one task, description, deadline, and next action.
-- User can start a timer.
-- User can mark task done.
-- User can pause or exit focus.
-- User can ask AI to make the task smaller.
+- Notifications should be AI-generated and context-aware.
+- Messaging should adapt to task type, timing, tone, and user history.
+- Notifications should support motivational, deadline, and planning prompts.
+- Users can control notification frequency, quiet hours, and style.
+
+Examples:
+
+- Gym: "Health is wealth. A short session still counts."
+- Medication: "Prevention is better than cure. Take this now while it is top of mind."
+- Family time: "Family is everything. A few intentional minutes matter."
 
 Acceptance criteria:
 
-- Starting focus hides the full backlog.
-- Completing a focus task updates task status globally.
-- User can return to Today after completion.
+- Notifications feel personalized rather than generic.
+- Users can mute or tune them easily.
+- Critical reminders remain clear without becoming shaming.
 
-### 10.7 Plan
+### 11.6 Analytics And Behavioral Insights
 
 User story:
 
-As a user, I want to see upcoming tasks and deadlines so I do not miss important life events.
+As a user, I want to understand how I work so I can improve my consistency and planning.
 
 Requirements:
 
-- Plan shows day and week views.
-- Plan shows tasks with deadlines.
-- User can change task deadline from Plan.
-- User can filter by category.
-
-Post-MVP requirements:
-
-- Calendar integration.
-- Drag task into time block.
-- AI suggests realistic work blocks.
+- Show tasks created vs completed over time.
+- Show commitment score and task follow-through.
+- Highlight streaks, drop-offs, bottlenecks, and workload patterns.
+- Surface AI-generated recommendations from recent behavior.
+- Default analysis window should emphasize the past 3 to 4 weeks.
 
 Acceptance criteria:
 
-- User can see tasks due today, tomorrow, and this week.
-- Updating a deadline in Plan updates the task everywhere.
+- Users can quickly understand whether they are overcommitting or under-planning.
+- Analytics are constructive and easy to interpret.
+- Insights connect clearly to suggested actions.
 
-### 10.8 You / Account
+## 12. AI System Requirements
 
-User story:
-
-As a user, I want to control the app's categories, notifications, AI behavior, and account settings.
-
-Requirements:
-
-- User can manage categories or life areas.
-- User can set AI tone: gentle, direct, playful.
-- User can configure notifications.
-- User can set quiet hours.
-- User can choose theme.
-- User can access privacy and export options in later release.
-
-Acceptance criteria:
-
-- User can create, rename, and delete a category.
-- Changing AI tone changes notification and message style.
-- Quiet hours prevent non-critical reminders.
-
-## 11. AI Assistant Requirements
-
-The AI assistant is both the brain and heart of the app. It should help with prioritization and planning while staying warm, transparent, and controllable.
+The AI layer is the main differentiator of the product and should be treated as both a productivity engine and a support layer.
 
 ### AI Capabilities
 
 1. Smart capture
-   - Parse natural language into structured task fields.
-   - Suggest category, priority, deadline, effort, and energy.
+   - Parse natural language from text or voice.
+   - Summarize and structure task details.
 
-2. Backlog triage
-   - Rank tasks by priority, deadline, effort, energy, value, and user behavior.
-   - Explain why a task is recommended.
+2. Prioritization
+   - Rank tasks using urgency, importance, effort, and behavior patterns.
+   - Re-rank dynamically as context changes.
 
-3. Top 3 for Today
-   - Suggest up to 3 tasks that matter today.
-   - Avoid overloading the user.
+3. Planning
+   - Suggest what belongs in To Do today.
+   - Recommend when to reduce scope.
+   - Propose roadmaps for larger work.
 
-4. Quick wins
-   - Suggest low-effort tasks that can be completed in short time windows.
+4. Coaching
+   - Detect patterns across recent weeks.
+   - Offer reflections and suggestions.
+   - Ask clarifying or reflective questions.
 
-5. Weekly planning
-   - Propose realistic weekly tasks.
-   - Flag overload.
-   - Help carry over unfinished tasks without guilt.
+5. Notification intelligence
+   - Generate tone-aware, category-aware reminders.
 
-6. Task breakdown
-   - Turn a large task into smaller steps.
+### AI Guardrails
 
-7. Reflection
-   - Summarize progress gently.
-   - Notice patterns without judgment.
+- AI should never shame the user.
+- AI should not silently create or delete important work without confirmation.
+- AI should explain major prioritization changes.
+- AI should allow override at every important decision point.
+- AI should clearly distinguish between recommendation and fact.
+- Coaching should remain supportive and non-clinical.
 
-### AI Recommendation Logic For MVP
+## 13. AI Recommendation Logic For MVP
 
-Start with a transparent rule-based score before using deeper personalization.
+Start with transparent rule-based logic, then add behavior-based tuning later.
 
-Example scoring model:
+Example scoring inputs:
 
 - High priority: +30
 - Medium priority: +15
@@ -535,376 +490,333 @@ Example scoring model:
 - Due today: +30
 - Due tomorrow: +20
 - Due this week: +10
-- Overdue: +25, but present with gentle copy
-- Effort 5 to 15 minutes: +10 for quick win lists
-- Effort 60+ minutes: -5 unless deadline is soon
-- High value: +20
-- High urgency: +20
-- Deferred more than 3 times: ask whether it still matters instead of simply boosting
+- Overdue: +25, but with gentle framing
+- Quick win effort: +10
+- Repeatedly deferred tasks: prompt for re-evaluation, not automatic promotion
+- User pattern bonus: apply when past behavior suggests a stronger completion window
 
-AI explanation examples:
+Example explanations:
 
-- "I put this near the top because it is high priority and due tomorrow."
-- "This is a quick win: it should take about 10 minutes."
-- "This has been deferred a few times. Want to keep it, shrink it, or move it to Someday?"
+- "I moved this up because it is high priority and due tomorrow."
+- "This looks like a quick win you usually finish easily."
+- "This task has been deferred several times. Want to keep it, shrink it, or move it out of the way?"
 
-### AI Guardrails
-
-- AI should not shame the user.
-- AI should not say the user failed.
-- AI should not silently delete or archive tasks.
-- AI should not create a large daily plan by default.
-- AI should always allow override.
-- AI should explain major priority changes.
-
-## 12. Notification Requirements
+## 14. Notification Requirements
 
 Notification goals:
 
-- Keep user informed.
-- Motivate gently.
-- Avoid becoming noisy or guilt-inducing.
+- Encourage action without pressure.
+- Support follow-through.
+- Reinforce habits and priorities.
+- Respect user attention.
 
 Notification types:
 
-- Deadline reminder.
-- Daily Top 3 reminder.
-- Quick win suggestion.
-- Weekly planning prompt.
-- Gentle carryover prompt.
+- Deadline reminder
+- Morning planning prompt
+- Smart nudges for stalled tasks
+- Habit reinforcement reminders
+- Weekly review prompt
+- AI coach reflection message
 
 Notification controls:
 
-- Enable or disable notifications.
-- Quiet hours.
-- AI tone.
-- Reminder frequency.
-- Critical deadline reminders separate from motivational nudges.
+- Enable or disable notifications
+- Quiet hours
+- Tone selection
+- Frequency settings
+- Category-specific notification rules
 
-Example notification copy:
+## 15. Analytics Requirements
 
-- "One tiny win could move the day forward."
-- "Your 3 focus tasks are ready when you are."
-- "This task is due soon. Want to do it now or re-plan?"
-- "No pressure. Want to clean up this week's backlog together?"
+The Analytics panel should make self-reflection practical and actionable.
 
-## 13. UX And Visual Design Requirements
+Key metrics:
+
+- Tasks created
+- Tasks completed
+- Completion rate
+- Commitment score
+- Average time to completion
+- Backlog growth
+- Stalled task count
+- Category balance
+- Routine consistency
+
+Insight types:
+
+- Overcommitment
+- Under-planning
+- Best performance windows
+- High-avoidance task clusters
+- Habit adherence trends
+- Completion quality by task size or category
+
+Design principle:
+
+- Show insights in plain language with a recommended action next to each one.
+
+## 16. UX And Visual Design Requirements
 
 ### Overall Feel
 
-The interface should feel:
+The app should feel:
 
-- Calm.
-- Friendly.
-- Lightweight.
-- Trustworthy.
-- Modern.
-- Easy to understand.
+- Calm
+- Modern
+- Supportive
+- Intelligent
+- Lightweight
+- Slightly futuristic
 
 It should not feel:
 
-- Corporate.
-- Harsh.
-- Overly gamified.
-- Visually crowded.
-- Like a project management tool for teams.
+- Corporate
+- Punitive
+- Overly gamified
+- Visually noisy
+- Like a team project management suite
 
-### Liquid Glass / Glassmorphism Direction
+### Liquid Glass Direction
 
-Use Apple-inspired Liquid Glass carefully, mainly for:
+Use a Liquid Glass-inspired design language with:
 
-- Bottom navigation.
-- Floating add button.
-- Small AI suggestion panels.
-- Dialogs.
-- Overlays.
+- Soft transparency
+- Layered surfaces
+- Smooth motion
+- Ambient gradients
+- Frosted navigation elements
+- Light-reactive cards and overlays
 
-Avoid applying glass styling to every content card because it may reduce readability and create visual noise.
+Guidelines:
 
-Design requirements:
+- Use glass styling selectively, especially for navigation, floating actions, AI surfaces, and overlays.
+- Keep text contrast high.
+- Prioritize readability over visual effects.
+- Motion should feel polished but subtle.
+- Respect accessibility and reduce motion settings.
 
-- High contrast text.
-- Clear visual hierarchy.
-- Soft but readable priority indicators.
-- Light and dark themes.
-- Motion and blur effects should be subtle.
-- Respect reduce motion and accessibility settings.
+### UX Requirements
 
-### Priority Colors
+- Intuitive navigation with low cognitive load.
+- Clear hierarchy between backlog, daily work, AI help, and insights.
+- High-engagement interactions without clutter.
+- Fast capture flow from anywhere in the app.
 
-Priority colors should be clear but not aggressive:
+## 17. User Flows
 
-- High: warm strong accent.
-- Medium: balanced accent.
-- Low: muted neutral accent.
+### Flow A: Conversational Task Creation
 
-Avoid creating a screen full of alarming red overdue tasks.
+1. User opens AI panel.
+2. User types or speaks a messy request.
+3. AI summarizes the request into a proposed task.
+4. AI asks follow-up questions if needed.
+5. User confirms.
+6. Task is created with structured fields and status.
 
-## 14. Key User Flows
+### Flow B: Daily Planning
 
-### Flow A: Add A Task
+1. User opens Today.
+2. App shows To Do, In Progress, and Completed for the day.
+3. AI highlights the most important tasks.
+4. User starts work by moving a task into In Progress.
+5. User completes or reschedules tasks as needed.
 
-1. User taps floating add button.
-2. User enters "Prepare quarterly review deck by Friday 3 pm, high priority."
-3. AI suggests:
-   - title: Prepare quarterly review deck
-   - category: Work
-   - deadline: Friday, 3 pm
-   - priority: High
-   - effort: 60 minutes
-4. User confirms or edits.
-5. Task is saved to Backlog and considered for Today or This Week.
+### Flow C: Backlog Grooming
 
-### Flow B: Start The Day
+1. User opens Backlog.
+2. User selects a date from the calendar.
+3. Backlog and planned tasks appear below.
+4. AI recommends what to promote into To Do.
+5. User accepts, edits, or ignores suggestions.
 
-1. User opens app.
-2. Today tab shows greeting.
-3. App shows Top 3 for Today.
-4. User taps a recommended task.
-5. User views AI reason.
-6. User starts Focus or marks task done.
+### Flow D: Coaching Reflection
 
-### Flow C: Handle Overwhelm
+1. User opens Analytics or AI Coach.
+2. AI reviews 3 to 4 weeks of data.
+3. AI highlights patterns and suggests changes.
+4. User reflects, adjusts priorities, or changes workload.
 
-1. User opens app with many overdue tasks.
-2. App avoids showing a red failure state.
-3. App says: "A few things did not fit. Want to choose what still matters?"
-4. User selects "Re-plan."
-5. AI suggests moving lower-priority items back to Backlog.
-6. User accepts or adjusts.
+### Flow E: Smart Reminder Loop
 
-### Flow D: Weekly Backlog Grooming
+1. AI detects a timely task or habit moment.
+2. App sends a tailored notification.
+3. User opens the task from the reminder.
+4. User completes, snoozes, or re-plans.
+5. AI learns from the response pattern.
 
-1. User taps "Plan my week."
-2. App shows a short summary of open tasks.
-3. AI suggests a realistic weekly set.
-4. User reviews stale tasks.
-5. User moves tasks to This Week, Later, Someday, or Delete.
-6. Today and Plan update with selected weekly tasks.
-
-### Flow E: Focus On One Task
-
-1. User taps a task.
-2. User selects "Focus."
-3. App opens a simple one-task screen.
-4. User starts timer or asks AI to break task down.
-5. User completes or pauses task.
-6. App returns to Today with a small progress message.
-
-## 15. MVP Scope
+## 18. MVP Scope
 
 ### Must Have
 
-- Mobile-first UI.
-- Bottom navigation: Today, Backlog, Focus, Plan, You.
-- Task creation and editing.
-- Title, description, category, priority, deadline date and time.
-- Task status and completion.
-- Backlog view with sorting and filtering.
-- Today Top 3.
-- Quick wins.
-- Basic rule-based AI scoring.
-- AI explanations for ranking.
-- Guilt-free carryover actions.
-- Category management.
-- Notification preferences.
-- Light and dark theme foundation.
+- Mobile-first UI
+- Five-panel navigation: Today, Backlog, AI, Analytics, Profile
+- Task CRUD
+- Workflow states: Backlog, To Do, In Progress, Completed
+- Text-based AI task creation
+- AI-assisted task structuring and confirmation
+- Rule-based AI prioritization
+- Today planning view
+- Backlog calendar planning view
+- Basic analytics dashboard
+- Smart notifications foundation
+- Theme and profile settings
 
 ### Should Have
 
-- Effort estimate.
-- Energy level.
-- Weekly planning flow.
-- Grooming mode.
-- Basic focus timer.
-- AI task breakdown.
-- Friendly notification copy.
+- Voice input for AI task capture
+- AI roadmap generation for large tasks
+- AI coaching summaries
+- Commitment score
+- Color customization
+- App icon customization
 
 ### Could Have
 
-- Natural language parsing.
-- Calendar integration.
-- Voice input.
-- Share sheet.
-- Streaks and weekly wins.
-- Task templates.
-- Manual drag reorder.
+- Proactive AI backlog adjustment suggestions
+- Recurring tasks
+- Habit tracking layer
+- Calendar integration
+- Subscription paywall
+- Advanced behavior modeling
 
 ### Won't Have In MVP
 
-- Team collaboration.
-- Complex calendar auto-scheduling.
-- Email integration.
-- Browser extension.
-- Full analytics dashboard.
-- Multi-user family spaces.
-- Enterprise features.
+- Team collaboration
+- Full project management features for organizations
+- Autonomous AI that changes plans without approval
+- Deep third-party integrations beyond basic notifications
 
-## 16. Release Plan
+## 19. Release Plan
 
 ### Phase 0: Prototype
 
 Goal:
 
-- Validate the feel, navigation, and core backlog concept.
+- Validate interaction model, emotional tone, and panel structure.
 
 Scope:
 
-- Static prototype or local data app.
-- Today, Backlog, Add Task, Task Detail, You.
-- Mock AI ranking.
-
-Success:
-
-- Users understand the product within 60 seconds.
-- Users say the app feels less stressful than a normal to-do list.
+- Static or local-data prototype.
+- Today, Backlog, AI, Analytics, Profile.
+- Mock prioritization and mock coaching insights.
 
 ### Phase 1: MVP
 
 Goal:
 
-- Build a usable single-user task manager with backlog-first prioritization.
+- Deliver a single-user AI task manager with backlog flow and core coaching.
 
 Scope:
 
 - Local or cloud task storage.
 - Task CRUD.
-- Backlog.
-- Today.
-- Plan basics.
-- Focus basics.
-- Rule-based AI scoring.
-- Notifications.
-- Categories.
+- Workflow states.
+- AI text capture.
+- Prioritization.
+- Analytics basics.
+- Notifications basics.
 
-Success:
-
-- Users create and manage real tasks for at least one week.
-- Users use Today and Backlog repeatedly.
-- AI Top 3 is accepted or edited, not ignored.
-
-### Phase 2: AI Companion
+### Phase 2: Coaching Layer
 
 Goal:
 
-- Make AI meaningfully helpful beyond sorting.
+- Make the AI meaningfully adaptive and behavior-aware.
 
 Scope:
 
-- Natural language capture.
-- AI task breakdown.
-- Weekly planning.
-- Re-planning.
-- Personalized suggestions.
-- Tone preferences.
+- 3 to 4 week analysis.
+- Personalized prioritization tuning.
+- Coaching prompts and reflections.
+- Dynamic notifications.
 
-Success:
-
-- Users accept AI recommendations.
-- Users report reduced decision fatigue.
-- Users complete weekly planning sessions.
-
-### Phase 3: Time And Ecosystem
+### Phase 3: Multimodal And Habit Expansion
 
 Goal:
 
-- Make the app fit into the user's real life schedule.
+- Improve capture speed and consistency loops.
 
 Scope:
 
-- Calendar integration.
-- Share sheet.
 - Voice capture.
-- Recurring tasks.
-- Cloud sync.
-- Cross-device support.
+- Habit support.
+- Better roadmap generation.
+- Calendar integration.
+- Deeper analytics.
 
-Success:
-
-- Users trust the app as their primary task system.
-- Fewer missed critical tasks.
-
-### Phase 4: Collaboration And Routines
-
-Goal:
-
-- Support shared life coordination and repeated workflows.
-
-Scope:
-
-- Shared household tasks.
-- Family or partner lists.
-- Routine templates.
-- Habit-like recurring plans.
-- More advanced insights.
-
-## 17. Privacy And Trust Requirements
-
-The product will contain sensitive personal and professional tasks. Trust must be a core design requirement.
-
-Requirements:
+## 20. Privacy And Trust Requirements
 
 - Make AI data usage clear.
-- Provide a way to delete user data.
-- Provide export in a later release.
-- Do not use personal task contents for public examples.
 - Allow users to disable AI suggestions.
-- Allow users to disable motivational messages.
-- Use secure storage for account and sync data.
+- Allow users to disable motivational or coaching messages.
+- Provide secure storage for sensitive task data.
+- Avoid using personal task content in analytics payloads.
+- Provide delete and export options in later phases.
 
-## 18. Accessibility Requirements
+## 21. Accessibility Requirements
 
-- Support dynamic type where possible.
-- Maintain readable contrast with glass effects.
+- Maintain readable contrast despite glass effects.
+- Support dynamic type where feasible.
 - Support reduce motion.
-- Do not rely only on color to show priority.
-- All actions should be reachable with screen readers.
-- Touch targets should be large enough for mobile use.
-- Notification settings should be easy to find.
+- Do not rely on color alone for task state or priority.
+- Ensure touch targets are large enough for mobile.
+- Support screen readers across primary flows.
 
-## 19. Analytics Events
+## 22. Analytics Events
 
 Suggested events:
 
 - task_created
+- task_updated
 - task_completed
-- task_deferred
-- task_moved_to_backlog
-- task_moved_to_today
-- task_priority_changed
-- ai_recommendation_viewed
-- ai_recommendation_accepted
-- ai_recommendation_rejected
-- grooming_started
-- grooming_completed
-- weekly_plan_started
-- weekly_plan_completed
-- focus_started
-- focus_completed
+- task_moved_to_todo
+- task_moved_to_in_progress
+- task_moved_to_completed
+- ai_task_capture_started
+- ai_task_capture_confirmed
+- ai_prioritization_viewed
+- ai_prioritization_accepted
+- ai_coach_opened
+- ai_coach_suggestion_accepted
+- analytics_opened
 - notification_opened
-- notification_disabled
-- category_created
-- onboarding_completed
+- notification_snoozed
+- profile_updated
+- theme_changed
+- subscription_viewed
 
-Avoid tracking private task content in analytics.
+## 23. Open Questions
 
-## 20. Open Questions
+1. Should MVP launch with local-only storage first, or support sign-in and sync from the start?
+2. How much proactive coaching is helpful before it feels intrusive?
+3. Should the AI panel and AI coach remain one unified experience, or split later into separate surfaces?
+4. Which analytics metrics matter most to users in the first 30 days?
+5. Should recurring habits be part of MVP or wait until behavior tracking is more mature?
+6. What level of voice capture quality is needed before it becomes a headline feature?
 
-1. Should the first platform be iOS only, or should the app be cross-platform from day one?
-2. Should AI require login in MVP, or can the first version use local rule-based suggestions only?
-3. Should "Life Sprint" be exposed as a term, or should user-facing copy use "This Week" and "Plan my week"?
-4. Should insights be part of You, or should they become a standalone tab later?
-5. How proactive should notifications be by default?
-6. Should user tasks sync to a backend in MVP, or start locally for speed?
-7. Should categories be fixed initially or fully customizable from onboarding?
+## 24. Recommended Product Decision
 
-## 21. Recommended Product Decision
+Build the MVP around three strategic pillars:
 
-Build the MVP around three core experiences:
+1. Conversational task creation
+   This is the clearest differentiator and should feel magical but trustworthy.
 
-1. Today: "What matters now?"
-2. Backlog: "Everything I care about, prioritized."
-3. Guilt-free replanning: "What did not fit, and what should happen next?"
+2. Backlog-to-execution clarity
+   Backlog, To Do, In Progress, and Completed should make work feel visible and manageable.
 
-This creates a clearer product wedge than building a broad task manager. The app should compete less on having every productivity feature and more on the emotional and prioritization experience: a friendly system that helps users make realistic progress across life.
+3. Supportive AI coaching
+   The product should help users improve planning behavior, not just store tasks.
+
+This combination creates a distinct product: not only a task manager, but an intelligent companion for planning, focus, consistency, and personal growth.
+
+## 25. Design And Delivery Outputs
+
+The product definition should support the following downstream deliverables:
+
+- Product Requirement Document
+- UI and UX wireframes
+- User flow diagrams
+- Feature breakdown with priorities
+- Liquid Glass design system
+- Interaction prototypes
 

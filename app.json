@@ -1,0 +1,17 @@
+{
+  "expo": {
+    "name": "AI Life Backlog Companion",
+    "slug": "ai-life-backlog-companion",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "splash": {
+      "resizeMode": "contain",
+      "backgroundColor": "#f4efe7"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ]
+  }
+}
+
